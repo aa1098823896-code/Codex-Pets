@@ -1,0 +1,57 @@
+#!/bin/zsh
+# Install side by side. An existing bundle, alias, or non-identical pet is never replaced.
+set -euo pipefail
+cd "${0:a:h}/.."
+app="Build/三小只.app"
+if [[ ! -d "$app" && -d "./三小只.app" ]]; then app="./三小只.app"; fi
+dest="$HOME/Applications/三小只.app"
+pets="${CODEX_HOME:-$HOME/.codex}/pets"
+test -s "$app/Contents/Resources/Friends.icns"
+test -s "$app/Contents/Resources/Render.metal"
+codesign --verify --strict --deep "$app"
+mkdir -p "$HOME/Applications" "$pets" Build/installation
+sources=(宠物包/经典版/*-pixel(/) 宠物包/经典版/*-toy(/))
+[[ $#sources == 6 ]]
+for p in $sources; do
+    [[ -s "$p/spritesheet.webp" && -s "$p/pet.json" ]]
+    destPet="$pets/${p:t}"
+    if [[ -e "$destPet" || -L "$destPet" ]]; then
+        if [[ -L "$destPet" ]] || ! diff -qr "$p" "$destPet"; then
+            print -u2 "保留已有宠物，未覆盖 $destPet";exit 1
+        fi
+    fi
+done
+if [[ -e "$dest" || -L "$dest" ]]; then
+    if [[ -L "$dest" ]] || ! diff -qr "$app" "$dest"; then
+        print -u2 "已有不同版本，原样保留 $dest";exit 1
+    fi
+fi
+for id in taotaoyun lanrongjie moheng; do
+    if [[ -d "$pets/$id" ]]; then
+        (cd "$pets";shasum -a 256 "$id"/{spritesheet.webp,pet.json})
+    fi
+done >Build/installation/previous.sha256
+if [[ ! -e "$dest" ]]; then
+    folder=$(mktemp -d "$HOME/Applications/.three-pets.XXXXXXXX")
+    ditto "$app" "$folder/三小只.app"
+    codesign --verify --deep --strict "$folder/三小只.app"
+    mv -n "$folder/三小只.app" "$dest"
+    rmdir "$folder"
+fi
+diff -qr "$app" "$dest"
+codesign --verify --strict --deep "$dest"
+for p in $sources; do
+    destPet="$pets/${p:t}"
+    if [[ ! -e "$destPet" ]]; then
+        folder=$(mktemp -d "$pets/.copy.XXXXXXXX")
+        ditto "$p" "$folder"
+        mv -n "$folder" "$destPet"
+    fi
+    diff -qr "$p" "$destPet"
+    print "已核验 $destPet"
+done
+if [[ -s Build/installation/previous.sha256 ]]; then
+    file="$PWD/Build/installation/previous.sha256"
+    (cd "$pets"; shasum -a 256 -c "$file")
+fi
+print "已核验 $dest"

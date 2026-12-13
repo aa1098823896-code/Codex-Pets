@@ -1,0 +1,21 @@
+#!/bin/zsh
+set -eu
+cd "${0:a:h}/.."
+py=${PYTHON:-python3}
+s="$HOME/.codex/skills/hatch-pet/scripts"
+for dir in QA/图集/*(/); do
+  "$py" "$s/combine_direction_blind_verdicts.py" --verdicts "$dir/blind-a.json" --verdicts "$dir/blind-b.json" --verdicts "$dir/blind-c.json" --json-out "$dir/vote.json" >/dev/null
+  "$py" "$s/validate_direction_blind_verdicts.py" --answer-key "$dir/key.json" --verdicts "$dir/vote.json" --json-out "$dir/verified.json" >/dev/null
+done
+"$py" - <<'PY'
+from pathlib import Path
+import json
+for folder in sorted(p for p in Path('QA/图集').glob('*-*') if p.is_dir()):
+    key={x['pair']:x for x in json.loads((folder/'key.json').read_text())['pairs']}
+    v=json.loads((folder/'verified.json').read_text())
+    scores=[]
+    for file in ['blind-a','blind-b','blind-c','vote']:
+        data=json.loads((folder/(file+'.json')).read_text())['pairs']
+        scores.append(sum(x[k]==key[x['pair']][k]['expected_direction'] for x in data for k in 'AB'))
+    print(folder.name,scores,v['ok'],v['warnings'][:4])
+PY

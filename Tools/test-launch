@@ -1,0 +1,6 @@
+#!/bin/zsh
+set -euo pipefail
+cd "${0:a:h}/.."
+mkdir -p Build QA
+swiftc -target arm64-apple-macosx14.0 -swift-version 5 -O Sources/DesktopLease.swift Tests/LaunchFixture.swift -o Build/test-launch
+python3 Tests/Launch.py Build/test-launch

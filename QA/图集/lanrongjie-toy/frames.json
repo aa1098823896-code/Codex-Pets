@@ -1,0 +1,963 @@
+{
+  "ok": true,
+  "minimum_margin": 9,
+  "jump": [
+    196,
+    188,
+    180,
+    188,
+    196
+  ],
+  "unique_gazes": 16,
+  "checks": [
+    {
+      "row": 0,
+      "col": 0,
+      "box": [
+        28,
+        31,
+        165,
+        196
+      ],
+      "margin": 12,
+      "colors": 11094,
+      "sha256": "434ecc7517b48b4d225d93c234106abcc23ceffc11577f1dc1b45e2676219d10"
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "box": [
+        28,
+        30,
+        164,
+        196
+      ],
+      "margin": 12,
+      "colors": 11235,
+      "sha256": "110a55dffb907e60b79172dd1d9cc089d06aa7343a203b7216aa6e00dbd5beb0"
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "box": [
+        28,
+        29,
+        164,
+        196
+      ],
+      "margin": 12,
+      "colors": 11274,
+      "sha256": "cbf8f140a50a4828aa82118c374cc042131d598862f81eb389b6da790ed14ec5"
+    },
+    {
+      "row": 0,
+      "col": 3,
+      "box": [
+        28,
+        31,
+        165,
+        197
+      ],
+      "margin": 11,
+      "colors": 11146,
+      "sha256": "d3ab53185c9d12ab5844b2d59f646d1c6afc74b9f27518fef9722b0d9c9a1389"
+    },
+    {
+      "row": 0,
+      "col": 4,
+      "box": [
+        28,
+        32,
+        164,
+        197
+      ],
+      "margin": 11,
+      "colors": 11066,
+      "sha256": "b474345c5c8392a968d91c69bebb7292b5148be650220ecca29503a83256141b"
+    },
+    {
+      "row": 0,
+      "col": 5,
+      "box": [
+        28,
+        32,
+        164,
+        196
+      ],
+      "margin": 12,
+      "colors": 11071,
+      "sha256": "05ab3ecb447a72a6335838eccf292a6bb778bb7cb0f6ae7a343bfb083cc57e0f"
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "box": [
+        53,
+        28,
+        159,
+        196
+      ],
+      "margin": 12,
+      "colors": 9502,
+      "sha256": "9ad29743abcf3216e8ae3c7549dabb87d096b2e0046bcd16798b7758e40f010f"
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "box": [
+        52,
+        28,
+        157,
+        193
+      ],
+      "margin": 15,
+      "colors": 8950,
+      "sha256": "09e12b456ab71489b8ff54c477472415ab3cc8cf25389f1cc2efc7fc6d608151"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "box": [
+        50,
+        27,
+        157,
+        193
+      ],
+      "margin": 15,
+      "colors": 9043,
+      "sha256": "b26912b78169f5d1e79ef9f680a21a7001bf620a970273aacd1887edeb8cea8c"
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "box": [
+        51,
+        28,
+        157,
+        196
+      ],
+      "margin": 12,
+      "colors": 9037,
+      "sha256": "41a63e548cf2a0bb3b90623ca39ccad008890b562ab86f6ffd813dcc9c967bd1"
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "box": [
+        53,
+        29,
+        159,
+        196
+      ],
+      "margin": 12,
+      "colors": 9451,
+      "sha256": "02fe98c9c666ec094849de0f1a0f24fe36953ed5f6a59d6f7febe6de062c4413"
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "box": [
+        54,
+        29,
+        161,
+        194
+      ],
+      "margin": 14,
+      "colors": 10147,
+      "sha256": "5e79722ee61eafaab17131e25f01cf52567cde7c6ffbe226c297221c2ababa03"
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "box": [
+        52,
+        27,
+        161,
+        193
+      ],
+      "margin": 15,
+      "colors": 10425,
+      "sha256": "16b0c607b176a95b2fc3441577dfbda01baf4c307265700196c874c1f148526d"
+    },
+    {
+      "row": 1,
+      "col": 7,
+      "box": [
+        54,
+        29,
+        160,
+        195
+      ],
+      "margin": 13,
+      "colors": 10189,
+      "sha256": "0e6cdb09766b012cdb3c3de6b0e982116c44a474262e0f03a96b5052cd335891"
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "box": [
+        33,
+        29,
+        139,
+        196
+      ],
+      "margin": 12,
+      "colors": 9534,
+      "sha256": "ba33d8a7be2b2dfaa2e3794838a3470d34fbd53319964a383635f0eee3d808e1"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "box": [
+        32,
+        28,
+        138,
+        193
+      ],
+      "margin": 15,
+      "colors": 10216,
+      "sha256": "1149e87c02a92783b2be133513a3bef795384a70848a9a1f329429d962306c89"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "box": [
+        31,
+        27,
+        140,
+        193
+      ],
+      "margin": 15,
+      "colors": 10635,
+      "sha256": "6ebb9b422bf891456c6ce26692fdb9b9d70fc3cad5a5bcf0aa5377a745206bd1"
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "box": [
+        31,
+        28,
+        138,
+        195
+      ],
+      "margin": 13,
+      "colors": 10267,
+      "sha256": "f0da4434b3d228c2aa2e3cb67762a2f94464564d49195087d0040e09c265b857"
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "box": [
+        33,
+        29,
+        139,
+        196
+      ],
+      "margin": 12,
+      "colors": 9590,
+      "sha256": "90896f67b2a87ee21f50cd261b0a6ff562242a0404bae811cc39dfc94dde8d1c"
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "box": [
+        35,
+        28,
+        140,
+        194
+      ],
+      "margin": 14,
+      "colors": 9113,
+      "sha256": "f89dc8744ab57cc8670e1ca9baa466fc46351330af163760cb6358b416f1b6c7"
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "box": [
+        35,
+        27,
+        141,
+        193
+      ],
+      "margin": 15,
+      "colors": 9234,
+      "sha256": "32f7b536707da34ce0aab0b7baac902afac560d9b8877c728614e065e2fd0137"
+    },
+    {
+      "row": 2,
+      "col": 7,
+      "box": [
+        34,
+        28,
+        140,
+        195
+      ],
+      "margin": 13,
+      "colors": 9185,
+      "sha256": "a842f0b6fdc615db6ae7c8f920b2b0ce3bb2dade41441356d214205632034eb5"
+    },
+    {
+      "row": 3,
+      "col": 0,
+      "box": [
+        27,
+        30,
+        164,
+        196
+      ],
+      "margin": 12,
+      "colors": 11445,
+      "sha256": "ddf9796b6c8be8e6e442d327a8743b7823dec9cc03eaf8e7eaf60d9c5838f72e"
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "box": [
+        22,
+        32,
+        162,
+        196
+      ],
+      "margin": 12,
+      "colors": 11538,
+      "sha256": "165809fe34e9a350c970aba372297ea93c5ecf32904c4513c7e7d691d051a371"
+    },
+    {
+      "row": 3,
+      "col": 2,
+      "box": [
+        22,
+        32,
+        160,
+        196
+      ],
+      "margin": 12,
+      "colors": 11496,
+      "sha256": "c4cf7a97b062f5296de95f22c5cbfa4521363f30a07a85be6aa41fd2bf0a17af"
+    },
+    {
+      "row": 3,
+      "col": 3,
+      "box": [
+        26,
+        31,
+        163,
+        196
+      ],
+      "margin": 12,
+      "colors": 11338,
+      "sha256": "334008e7f801d944c8d5ce61a1f65e6801abedfc3b77c1962c5d8ff92e815621"
+    },
+    {
+      "row": 4,
+      "col": 0,
+      "box": [
+        27,
+        42,
+        166,
+        196
+      ],
+      "margin": 12,
+      "colors": 10590,
+      "sha256": "b536e7fa1e729d85c415f1a392e4b32fee9de1cfb9e417706b4a85739c70d429"
+    },
+    {
+      "row": 4,
+      "col": 1,
+      "box": [
+        29,
+        13,
+        164,
+        188
+      ],
+      "margin": 13,
+      "colors": 12468,
+      "sha256": "b2664ac94e8ad7d60a65f8b05f19d14dd57fcd5ba9bf7a04eee24a080605fead"
+    },
+    {
+      "row": 4,
+      "col": 2,
+      "box": [
+        28,
+        9,
+        164,
+        180
+      ],
+      "margin": 9,
+      "colors": 12263,
+      "sha256": "873980edf84e05ea2b3aa4f1a172dfdbeaa4030e9ae28c14c9ef2fb70c952d11"
+    },
+    {
+      "row": 4,
+      "col": 3,
+      "box": [
+        28,
+        17,
+        164,
+        188
+      ],
+      "margin": 17,
+      "colors": 12305,
+      "sha256": "a7699283bf76ffcbed61ba6dc1573aef91573cb1a65a2809a1ddfea0b9825de4"
+    },
+    {
+      "row": 4,
+      "col": 4,
+      "box": [
+        28,
+        32,
+        164,
+        196
+      ],
+      "margin": 12,
+      "colors": 11023,
+      "sha256": "27b38ec8a6cfa109f494163c2c288bcf72a3c54523e9228eb451a8d67a071f49"
+    },
+    {
+      "row": 5,
+      "col": 0,
+      "box": [
+        28,
+        30,
+        165,
+        196
+      ],
+      "margin": 12,
+      "colors": 11263,
+      "sha256": "d101ddaedb48323670fe393200f4ad36e72641a9345f32dcca5acd5999a54ddd"
+    },
+    {
+      "row": 5,
+      "col": 1,
+      "box": [
+        28,
+        36,
+        165,
+        197
+      ],
+      "margin": 11,
+      "colors": 10982,
+      "sha256": "5bc9fcd03aca0a6f456736c9d74a1e7550b1d55b2bff6c51d16e58e00f974d25"
+    },
+    {
+      "row": 5,
+      "col": 2,
+      "box": [
+        25,
+        48,
+        167,
+        198
+      ],
+      "margin": 10,
+      "colors": 9896,
+      "sha256": "b143684073b7065cc0c7b40ac2fb4ca9624df0bdb2d4a26cf3259e650763787a"
+    },
+    {
+      "row": 5,
+      "col": 3,
+      "box": [
+        26,
+        51,
+        167,
+        198
+      ],
+      "margin": 10,
+      "colors": 9675,
+      "sha256": "97ff5e3c0289cbd4820fe412f5bd082991dec0df0617b05a82e8f1413afea0f5"
+    },
+    {
+      "row": 5,
+      "col": 4,
+      "box": [
+        25,
+        51,
+        167,
+        198
+      ],
+      "margin": 10,
+      "colors": 9703,
+      "sha256": "723802321caca72c551b4cb22c5fb679b68f8b14f5e61510301313910143141a"
+    },
+    {
+      "row": 5,
+      "col": 5,
+      "box": [
+        26,
+        49,
+        167,
+        197
+      ],
+      "margin": 11,
+      "colors": 9866,
+      "sha256": "37d5466d4bd7f92f332a6a4ea58b2974644b1f7673976c05bb1c68e172ae1ffe"
+    },
+    {
+      "row": 5,
+      "col": 6,
+      "box": [
+        26,
+        39,
+        165,
+        197
+      ],
+      "margin": 11,
+      "colors": 10840,
+      "sha256": "99c0ce56d8fd3d2cbe4dd2c45f31eba2c76aaec508b9271611f8310ba748d35b"
+    },
+    {
+      "row": 5,
+      "col": 7,
+      "box": [
+        28,
+        30,
+        164,
+        196
+      ],
+      "margin": 12,
+      "colors": 11299,
+      "sha256": "ab53d50f56a53055beacf6dc6d089d067f54c6a60492b4deb60ee9ce4eafa371"
+    },
+    {
+      "row": 6,
+      "col": 0,
+      "box": [
+        27,
+        29,
+        166,
+        197
+      ],
+      "margin": 11,
+      "colors": 11243,
+      "sha256": "5f89fa60947a88d011ccbe208cf751a63ff89ac531573f879c79dae7a5964d5b"
+    },
+    {
+      "row": 6,
+      "col": 1,
+      "box": [
+        25,
+        34,
+        166,
+        197
+      ],
+      "margin": 11,
+      "colors": 11032,
+      "sha256": "a4d1d28d943344c9f96730080afc89d027bfec6d427294243722687f99e351d6"
+    },
+    {
+      "row": 6,
+      "col": 2,
+      "box": [
+        25,
+        36,
+        167,
+        197
+      ],
+      "margin": 11,
+      "colors": 10860,
+      "sha256": "b4b65dac74eaca7b6449da75373d79e295f52a45fff205465ec073478d0d546b"
+    },
+    {
+      "row": 6,
+      "col": 3,
+      "box": [
+        26,
+        32,
+        165,
+        198
+      ],
+      "margin": 10,
+      "colors": 10986,
+      "sha256": "194e61d91d882c9231afcc7ee8fbe3f997c852efca87379a58947843b482d723"
+    },
+    {
+      "row": 6,
+      "col": 4,
+      "box": [
+        26,
+        34,
+        165,
+        197
+      ],
+      "margin": 11,
+      "colors": 10971,
+      "sha256": "5fec6c0af38611f2c05094b85dc14c305fdd451b6c5a8b896837e8062b87a2a2"
+    },
+    {
+      "row": 6,
+      "col": 5,
+      "box": [
+        27,
+        32,
+        165,
+        197
+      ],
+      "margin": 11,
+      "colors": 11089,
+      "sha256": "0a4eaf953251eff5b445a8f0ab3c656bbd5b31b5b89ece00423a5e934a531581"
+    },
+    {
+      "row": 7,
+      "col": 0,
+      "box": [
+        28,
+        31,
+        164,
+        196
+      ],
+      "margin": 12,
+      "colors": 10594,
+      "sha256": "45f8db080bc95faeab2595a43f407d0fc7572fd62ea1d2163bf566de3dcc986b"
+    },
+    {
+      "row": 7,
+      "col": 1,
+      "box": [
+        27,
+        33,
+        164,
+        196
+      ],
+      "margin": 12,
+      "colors": 10467,
+      "sha256": "22656d5a7e12853c48c45e7641916124d288bcca73e88ca459d3f3178df38ece"
+    },
+    {
+      "row": 7,
+      "col": 2,
+      "box": [
+        30,
+        34,
+        168,
+        196
+      ],
+      "margin": 12,
+      "colors": 10616,
+      "sha256": "f31f2b2df01ad85392df447f112403dfa847677ecc37012f1fd2c8a67b7250e8"
+    },
+    {
+      "row": 7,
+      "col": 3,
+      "box": [
+        27,
+        34,
+        164,
+        197
+      ],
+      "margin": 11,
+      "colors": 10400,
+      "sha256": "010bc8001a032a79c077e7723c0966f95cdab6ace13b809ac4be0db711606efa"
+    },
+    {
+      "row": 7,
+      "col": 4,
+      "box": [
+        23,
+        33,
+        163,
+        197
+      ],
+      "margin": 11,
+      "colors": 10551,
+      "sha256": "58e2f79ea7798152ae7660a9a2ba27c38da6088755b62af49e75a8f3e4e3943c"
+    },
+    {
+      "row": 7,
+      "col": 5,
+      "box": [
+        28,
+        32,
+        165,
+        196
+      ],
+      "margin": 12,
+      "colors": 10769,
+      "sha256": "c15326ff1bd58609433f1e9ff725e580a7872c0452571761a75d41a5308bad97"
+    },
+    {
+      "row": 8,
+      "col": 0,
+      "box": [
+        26,
+        30,
+        160,
+        197
+      ],
+      "margin": 11,
+      "colors": 11180,
+      "sha256": "8b9db8d06f38e593c2116d026d9d636b683590be7d77702146064a9178eed3c7"
+    },
+    {
+      "row": 8,
+      "col": 1,
+      "box": [
+        27,
+        31,
+        165,
+        196
+      ],
+      "margin": 12,
+      "colors": 11051,
+      "sha256": "6167ca8c53d444df247e265be9dcc7ee48b44e1e4733fdfae39c5e93bc7eb543"
+    },
+    {
+      "row": 8,
+      "col": 2,
+      "box": [
+        34,
+        33,
+        166,
+        196
+      ],
+      "margin": 12,
+      "colors": 10531,
+      "sha256": "22e7b7fa44b1514844b0465642ed987e309daf54ea839b76ce0dd467fb7b592f"
+    },
+    {
+      "row": 8,
+      "col": 3,
+      "box": [
+        33,
+        34,
+        166,
+        197
+      ],
+      "margin": 11,
+      "colors": 10445,
+      "sha256": "7dbebbf83f8fc3093874ec0db0b2b90e43f0eb0d7d847c836d94859a76139346"
+    },
+    {
+      "row": 8,
+      "col": 4,
+      "box": [
+        27,
+        33,
+        165,
+        197
+      ],
+      "margin": 11,
+      "colors": 10839,
+      "sha256": "df8bda59e13ebb8029da41e9c0fbc30287921a081ae46bb49b52b9c6353941cc"
+    },
+    {
+      "row": 8,
+      "col": 5,
+      "box": [
+        26,
+        31,
+        159,
+        197
+      ],
+      "margin": 11,
+      "colors": 10849,
+      "sha256": "e4ab1d0947019d339fb169f8fc54df42aacba41e44c7dfa42884adf67c131f16"
+    },
+    {
+      "row": 9,
+      "col": 0,
+      "box": [
+        28,
+        31,
+        165,
+        196
+      ],
+      "margin": 12,
+      "colors": 11330,
+      "sha256": "be164a1af3b74c84a33a3fe404a54994e90141237af8680dc9e18c697182aa5f"
+    },
+    {
+      "row": 9,
+      "col": 1,
+      "box": [
+        30,
+        31,
+        167,
+        197
+      ],
+      "margin": 11,
+      "colors": 10980,
+      "sha256": "b9342981ad17534597adda434419ffba20b0daffc836761bbff139ba412487fc"
+    },
+    {
+      "row": 9,
+      "col": 2,
+      "box": [
+        36,
+        31,
+        168,
+        197
+      ],
+      "margin": 11,
+      "colors": 10709,
+      "sha256": "cfb1a4d69a30cb099af3669a47e78e53a2c503d4de7d78854ee121e9895d8a78"
+    },
+    {
+      "row": 9,
+      "col": 3,
+      "box": [
+        40,
+        31,
+        166,
+        197
+      ],
+      "margin": 11,
+      "colors": 10484,
+      "sha256": "815220879a0cc603375d126e4dc2df0c60b336ba25df44ac21e06e0cde4023b3"
+    },
+    {
+      "row": 9,
+      "col": 4,
+      "box": [
+        43,
+        31,
+        164,
+        197
+      ],
+      "margin": 11,
+      "colors": 10420,
+      "sha256": "bc6e1c606e120f4126fe176e8872a4f1283b5e84cda08e0d56076c194ed17a55"
+    },
+    {
+      "row": 9,
+      "col": 5,
+      "box": [
+        41,
+        32,
+        166,
+        197
+      ],
+      "margin": 11,
+      "colors": 10383,
+      "sha256": "feeeafc61399b369242e3497c38bd000a2948b3eb6be2e92751c355bd0e64d2d"
+    },
+    {
+      "row": 9,
+      "col": 6,
+      "box": [
+        36,
+        33,
+        168,
+        197
+      ],
+      "margin": 11,
+      "colors": 10490,
+      "sha256": "dec0cf3f9656b6b34977fe932e36ee304b262d31dae23b847dd7cff36b6c32f7"
+    },
+    {
+      "row": 9,
+      "col": 7,
+      "box": [
+        29,
+        34,
+        167,
+        197
+      ],
+      "margin": 11,
+      "colors": 10436,
+      "sha256": "d1fc97532a0df65929d7277e03d220962c0b732599ff949b06e24e2934f11bfb"
+    },
+    {
+      "row": 10,
+      "col": 0,
+      "box": [
+        28,
+        35,
+        165,
+        196
+      ],
+      "margin": 12,
+      "colors": 10373,
+      "sha256": "2893fe6e7f8ef2f4afdfc48b98903af1ae587073d1980045004badb8ba8ee16e"
+    },
+    {
+      "row": 10,
+      "col": 1,
+      "box": [
+        24,
+        34,
+        162,
+        197
+      ],
+      "margin": 11,
+      "colors": 10553,
+      "sha256": "b9230a3713713f1b1916ef6d0b0c0658f9260e78472849e7b679a4bd23e68b0a"
+    },
+    {
+      "row": 10,
+      "col": 2,
+      "box": [
+        25,
+        33,
+        156,
+        197
+      ],
+      "margin": 11,
+      "colors": 10541,
+      "sha256": "bd544cf6df52abdd3a3dbdb7075bd062e1943f8762c2aa4e3baceac5c6cf39a4"
+    },
+    {
+      "row": 10,
+      "col": 3,
+      "box": [
+        26,
+        33,
+        151,
+        197
+      ],
+      "margin": 11,
+      "colors": 10536,
+      "sha256": "d867974512f64a7a9117f9d61436dcc70b4d97353f723bc185773f92a394c94f"
+    },
+    {
+      "row": 10,
+      "col": 4,
+      "box": [
+        28,
+        32,
+        148,
+        197
+      ],
+      "margin": 11,
+      "colors": 10570,
+      "sha256": "60691a5de0013eb87951ed39ad5552436bbc4defb32d6fabde53ee41981e16c7"
+    },
+    {
+      "row": 10,
+      "col": 5,
+      "box": [
+        27,
+        31,
+        152,
+        197
+      ],
+      "margin": 11,
+      "colors": 10876,
+      "sha256": "32e4f433ac70d653beddc31695280a434ab4e2429b93227c21163ef5a0366940"
+    },
+    {
+      "row": 10,
+      "col": 6,
+      "box": [
+        25,
+        31,
+        157,
+        197
+      ],
+      "margin": 11,
+      "colors": 11527,
+      "sha256": "c25ee20e440e07219c01585dfba10da0b0dfd723ba54059f70e1fda8ddff11a1"
+    },
+    {
+      "row": 10,
+      "col": 7,
+      "box": [
+        24,
+        31,
+        161,
+        197
+      ],
+      "margin": 11,
+      "colors": 11561,
+      "sha256": "d7f2321af520123e38b2594cabbd6070f6197ae73792ebe3bc4f3e460267fb10"
+    }
+  ]
+}

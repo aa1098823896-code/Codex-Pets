@@ -1,0 +1,4 @@
+#!/bin/zsh
+set -eu
+cd "${0:a:h}/.."
+Tools/compile Tools/Study.swift -o Build/study-$1

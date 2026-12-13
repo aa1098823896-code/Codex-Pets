@@ -1,0 +1,5 @@
+#!/bin/zsh
+set -eu
+cd "${0:a:h}/.."
+Tools/compile Tools/Export.swift -o Build/export
+Build/export

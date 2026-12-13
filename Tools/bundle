@@ -1,0 +1,72 @@
+#!/bin/zsh
+# Portable local delivery. No photos, incoming references or scratch files.
+set -euo pipefail
+cd "${0:a:h}/.."
+mkdir -p Build
+if [[ ! -s QA/三小只演示.mp4 ]]; then
+    print -u2 "缺少演示视频。请先运行 Tools/movie，再生成完整包。"
+    exit 1
+fi
+folder=$(mktemp -d "$PWD/Build/share.XXXXXX")
+out="$folder/三小只"
+mkdir "$out"
+app="Build/三小只.app"
+if [[ ! -d "$app" && -d "./三小只.app" ]]; then app="./三小只.app"; fi
+codesign --verify --strict --deep "$app"
+for directory in Assets Sources Tools Tests QA 宠物包; do
+    ditto --norsrc --noextattr "$directory" "$out/$directory"
+done
+for doc in README.md README.en.md 验收.md; do cp "$doc" "$out/$doc"; done
+ditto --norsrc --noextattr "$app" "$out/三小只.app"
+python3 - "$out" <<'PY'
+import sys,hashlib,zipfile
+from pathlib import Path
+base=Path(sys.argv[1])
+checks=[]
+for file in sorted(base.rglob('*')):
+    assert not file.is_symlink(),file
+    if file.is_file():
+        rel=file.relative_to(base)
+        assert 'Build' not in rel.parts and rel.suffix.lower() not in {'.jpg','.heic','.jpeg','.log'},rel
+        if file.name=='.DS_Store':
+            file.unlink()
+            continue
+        content=file.read_bytes()
+        assert str(Path.home()).encode('utf-8') not in content,rel
+        checks.append(hashlib.sha256(content).hexdigest()+'  '+str(rel))
+(base/'SHA256SUMS').write_text('\n'.join(checks)+'\n')
+print(len(checks),'files')
+# Preserve executable permissions and mark Chinese paths as UTF-8 so that
+# independent ZIP readers and Archive Utility see exactly the same file names.
+path=base.parent/'三小只-完整包.zip'
+with zipfile.ZipFile(path,'w',compression=zipfile.ZIP_DEFLATED) as package:
+    for item in sorted(base.rglob('*')):
+        package.write(item,item.relative_to(base.parent))
+with zipfile.ZipFile(path) as package:
+    assert package.testzip() is None
+    binary=package.getinfo('三小只/三小只.app/Contents/MacOS/ThreeFriends')
+    assert (binary.external_attr>>16)&0o111
+    assert package.read(binary)==(base/'三小只.app/Contents/MacOS/ThreeFriends').read_bytes()
+PY
+ditto -x -k "$folder/三小只-完整包.zip" "$folder/unpacked"
+(
+  cd "$folder/unpacked/三小只"
+  shasum -a 256 -c SHA256SUMS > "$folder/check.log"
+  codesign --verify --strict --deep "三小只.app"
+  test -x 三小只.app/Contents/MacOS/ThreeFriends
+  test -x Tools/build
+  test -s QA/三小只演示.mp4
+  test -s QA/像素合照.png
+  test -s 验收.md
+)
+mv "$folder/三小只-完整包.zip" ./
+shasum -a 256 三小只-完整包.zip > 三小只-完整包.sha256
+cat 三小只-完整包.sha256
+mv "$folder/check.log" Build/distribution-verify.log
+python3 - "$folder" <<'PY'
+import sys,shutil
+from pathlib import Path
+p=Path(sys.argv[1])
+assert p.parent==Path.cwd()/'Build' and p.name.startswith('share.')
+shutil.rmtree(p)
+PY

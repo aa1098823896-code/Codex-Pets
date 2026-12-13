@@ -1,0 +1,266 @@
+{
+  "actualOfflineMixPeak" : 0.21511290967464447,
+  "clipCount" : 25,
+  "clips" : [
+    {
+      "absPeak" : 0.062790159999999998,
+      "buildMs" : 2.3450000007869676,
+      "frames" : 10656,
+      "label" : "taotaoyun.touch",
+      "largestStep" : 0.005855519,
+      "maxDC" : 1.8789838679656125e-07,
+      "rms" : 0.013175667765043834,
+      "seconds" : 0.222
+    },
+    {
+      "absPeak" : 0.069735870000000005,
+      "buildMs" : 0.30212500132620335,
+      "frames" : 15744,
+      "label" : "taotaoyun.jump",
+      "largestStep" : 0.0082430495000000003,
+      "maxDC" : 9.0481071667115758e-07,
+      "rms" : 0.013877687310411809,
+      "seconds" : 0.32800000000000001
+    },
+    {
+      "absPeak" : 0.044124335000000001,
+      "buildMs" : 0.16712499927962199,
+      "frames" : 12000,
+      "label" : "taotaoyun.eat",
+      "largestStep" : 0.0047321689999999996,
+      "maxDC" : 6.9883540458478189e-07,
+      "rms" : 0.009608551904521673,
+      "seconds" : 0.25
+    },
+    {
+      "absPeak" : 0.044701273999999999,
+      "buildMs" : 0.73712500307010487,
+      "frames" : 41760,
+      "label" : "taotaoyun.sleep",
+      "largestStep" : 0.0027585510000000001,
+      "maxDC" : 6.6776855201233771e-07,
+      "rms" : 0.0092729123089782695,
+      "seconds" : 0.87
+    },
+    {
+      "absPeak" : 0.056248933000000001,
+      "buildMs" : 0.72908333822852001,
+      "frames" : 24240,
+      "label" : "taotaoyun.sparkle",
+      "largestStep" : 0.0084491540000000004,
+      "maxDC" : 2.1246993429399317e-07,
+      "rms" : 0.011184904334059709,
+      "seconds" : 0.505
+    },
+    {
+      "absPeak" : 0.051150396000000001,
+      "buildMs" : 0.27099999715574086,
+      "frames" : 12480,
+      "label" : "taotaoyun.toss",
+      "largestStep" : 0.0030979110000000001,
+      "maxDC" : 3.8161546481752535e-06,
+      "rms" : 0.0118525874914613,
+      "seconds" : 0.26000000000000001
+    },
+    {
+      "absPeak" : 0.096455639999999995,
+      "buildMs" : 1.1349166670697741,
+      "frames" : 33744,
+      "label" : "taotaoyun.finish",
+      "largestStep" : 0.011567457999999999,
+      "maxDC" : 9.9519782501944413e-07,
+      "rms" : 0.015611579045616891,
+      "seconds" : 0.70299999999999996
+    },
+    {
+      "absPeak" : 0.059485785999999999,
+      "buildMs" : 1.965666662727017,
+      "frames" : 19200,
+      "label" : "taotaoyun.greet",
+      "largestStep" : 0.0061650834999999998,
+      "maxDC" : 7.0665750682735728e-07,
+      "rms" : 0.013465335152463441,
+      "seconds" : 0.40000000000000002
+    },
+    {
+      "absPeak" : 0.066162009999999993,
+      "buildMs" : 1.0862500057555735,
+      "frames" : 10656,
+      "label" : "lanrongjie.touch",
+      "largestStep" : 0.0082694959999999994,
+      "maxDC" : 2.3902266974840372e-06,
+      "rms" : 0.016223141916321147,
+      "seconds" : 0.222
+    },
+    {
+      "absPeak" : 0.066039965000000006,
+      "buildMs" : 0.89983332873089239,
+      "frames" : 15744,
+      "label" : "lanrongjie.jump",
+      "largestStep" : 0.010470862500000001,
+      "maxDC" : 7.6602902724473457e-06,
+      "rms" : 0.017230006283403803,
+      "seconds" : 0.32800000000000001
+    },
+    {
+      "absPeak" : 0.047952313000000003,
+      "buildMs" : 0.4621666666935198,
+      "frames" : 12000,
+      "label" : "lanrongjie.eat",
+      "largestStep" : 0.0071284002999999997,
+      "maxDC" : 2.4405917125497705e-06,
+      "rms" : 0.012226913016424023,
+      "seconds" : 0.25
+    },
+    {
+      "absPeak" : 0.042631544,
+      "buildMs" : 1.0732083319453523,
+      "frames" : 41760,
+      "label" : "lanrongjie.sleep",
+      "largestStep" : 0.0037921109999999999,
+      "maxDC" : 8.8451041355076485e-06,
+      "rms" : 0.010794494186407622,
+      "seconds" : 0.87
+    },
+    {
+      "absPeak" : 0.057144474000000001,
+      "buildMs" : 0.77245833381311968,
+      "frames" : 24240,
+      "label" : "lanrongjie.sparkle",
+      "largestStep" : 0.0098596624999999997,
+      "maxDC" : 1.8755270646655364e-06,
+      "rms" : 0.014349019230659669,
+      "seconds" : 0.505
+    },
+    {
+      "absPeak" : 0.052723195,
+      "buildMs" : 0.29550000181188807,
+      "frames" : 12480,
+      "label" : "lanrongjie.toss",
+      "largestStep" : 0.003554719,
+      "maxDC" : 3.4854161507518021e-05,
+      "rms" : 0.014575601315749307,
+      "seconds" : 0.26000000000000001
+    },
+    {
+      "absPeak" : 0.095497159999999998,
+      "buildMs" : 1.3156666682334617,
+      "frames" : 33744,
+      "label" : "lanrongjie.finish",
+      "largestStep" : 0.016359889999999998,
+      "maxDC" : 2.8174425887482895e-06,
+      "rms" : 0.01898644223294766,
+      "seconds" : 0.70299999999999996
+    },
+    {
+      "absPeak" : 0.063729263999999994,
+      "buildMs" : 0.39512500370619819,
+      "frames" : 19200,
+      "label" : "lanrongjie.greet",
+      "largestStep" : 0.0089144594999999993,
+      "maxDC" : 4.551211481542463e-06,
+      "rms" : 0.016641379710027694,
+      "seconds" : 0.40000000000000002
+    },
+    {
+      "absPeak" : 0.083876210000000007,
+      "buildMs" : 0.26191666984232143,
+      "frames" : 10656,
+      "label" : "moheng.touch",
+      "largestStep" : 0.0062962314000000004,
+      "maxDC" : 6.9095006958280633e-05,
+      "rms" : 0.015651588369117123,
+      "seconds" : 0.222
+    },
+    {
+      "absPeak" : 0.079454473999999997,
+      "buildMs" : 0.33262500073760748,
+      "frames" : 15744,
+      "label" : "moheng.jump",
+      "largestStep" : 0.0072821463000000003,
+      "maxDC" : 5.6572472902450252e-05,
+      "rms" : 0.016173347657105576,
+      "seconds" : 0.32800000000000001
+    },
+    {
+      "absPeak" : 0.061431390000000002,
+      "buildMs" : 0.17491666949354112,
+      "frames" : 12000,
+      "label" : "moheng.eat",
+      "largestStep" : 0.0057727280000000004,
+      "maxDC" : 5.0905546947560039e-05,
+      "rms" : 0.011794396101964821,
+      "seconds" : 0.25
+    },
+    {
+      "absPeak" : 0.050228383000000001,
+      "buildMs" : 0.70312499883584678,
+      "frames" : 41760,
+      "label" : "moheng.sleep",
+      "largestStep" : 0.0026495932000000001,
+      "maxDC" : 6.4863722640737728e-06,
+      "rms" : 0.010135207990480989,
+      "seconds" : 0.87
+    },
+    {
+      "absPeak" : 0.074255589999999996,
+      "buildMs" : 0.70287500420818105,
+      "frames" : 24240,
+      "label" : "moheng.sparkle",
+      "largestStep" : 0.0076192739999999997,
+      "maxDC" : 2.7072330369748174e-05,
+      "rms" : 0.013471537861886998,
+      "seconds" : 0.505
+    },
+    {
+      "absPeak" : 0.063700450000000006,
+      "buildMs" : 0.26108333258889616,
+      "frames" : 12480,
+      "label" : "moheng.toss",
+      "largestStep" : 0.0025693052000000001,
+      "maxDC" : 4.4394427315539387e-06,
+      "rms" : 0.01360918617672166,
+      "seconds" : 0.26000000000000001
+    },
+    {
+      "absPeak" : 0.12092827,
+      "buildMs" : 1.0236666639684699,
+      "frames" : 33744,
+      "label" : "moheng.finish",
+      "largestStep" : 0.010748794000000001,
+      "maxDC" : 5.0231246954129022e-05,
+      "rms" : 0.018438544794305577,
+      "seconds" : 0.70299999999999996
+    },
+    {
+      "absPeak" : 0.080369369999999996,
+      "buildMs" : 0.32308333175024018,
+      "frames" : 19200,
+      "label" : "moheng.greet",
+      "largestStep" : 0.0062891785,
+      "maxDC" : 6.4315034555284168e-05,
+      "rms" : 0.015383941860462918,
+      "seconds" : 0.40000000000000002
+    },
+    {
+      "absPeak" : 0.17000000000000001,
+      "buildMs" : 16.298499998811167,
+      "frames" : 288000,
+      "label" : "ensemble",
+      "largestStep" : 0.020327913,
+      "maxDC" : 6.0840149668342622e-06,
+      "rms" : 0.019127375598472111,
+      "seconds" : 6
+    }
+  ],
+  "defaultSilent" : true,
+  "droppedExcessImpressions" : true,
+  "manualOfflineOnly" : true,
+  "maxConcurrentVoices" : 4,
+  "rateHz" : 48000,
+  "releasedAfterIdle" : true,
+  "releasedOnDisable" : true,
+  "releasedOnStop" : true,
+  "submitted4000RequestsMs" : 0.33212499693036079,
+  "trioNotes" : 43
+}

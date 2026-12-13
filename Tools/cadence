@@ -1,0 +1,6 @@
+#!/bin/zsh
+set -eu
+cd "${0:a:h}/.."
+mkdir -p QA Build
+Tools/compile Tests/Cadence.swift -o Build/cadence
+Build/cadence

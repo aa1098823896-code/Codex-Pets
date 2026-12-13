@@ -1,0 +1,8 @@
+#!/bin/zsh
+set -eu
+cd "${0:a:h}/.."
+PYTHON=${PYTHON:-python3}
+for dir in 宠物包/当前版/*; do
+  key=${dir:t}
+  "$PYTHON" "$HOME/.codex/skills/hatch-pet/scripts/make_direction_blind_qa_sheet.py" "$dir/spritesheet.webp" --output "QA/图集/$key/blind.png" --answer-key "QA/图集/$key/key.json" > /dev/null
+done

@@ -1,0 +1,296 @@
+[
+  {
+    "id": "lanrongjie-pixel",
+    "slots": [
+      73,
+      74
+    ],
+    "versions": [
+      {
+        "layout": "当前版",
+        "bytes": 42884,
+        "sha256": "13c82ada6b1efa56eaa441dab6c2aba9e5b6ad549c4fbf4643b8a7d21d9ee9b9"
+      },
+      {
+        "layout": "经典版",
+        "bytes": 42948,
+        "sha256": "9938f3027ff9d54618fb39b6ff9c08134af8a4234a3fa95699664331dccc06de"
+      }
+    ],
+    "reviewed_rows": [],
+    "continuity_notes": [
+      "067.5->090 diff is a local outlier (492 pixels vs neighbor average 242)",
+      "112.5->135 diff is a local outlier (676 pixels vs neighbor average 246)",
+      "225->247.5 diff is a local outlier (676 pixels vs neighbor average 246)",
+      "270->292.5 diff is a local outlier (492 pixels vs neighbor average 242)"
+    ],
+    "direction_scores": [
+      28,
+      28,
+      28,
+      28
+    ]
+  },
+  {
+    "id": "lanrongjie-toy",
+    "slots": [
+      73,
+      74
+    ],
+    "versions": [
+      {
+        "layout": "当前版",
+        "bytes": 1724620,
+        "sha256": "8a51d1aada5f6c7fc7a6ad207c2869ae68159ebb008d74e14ecd06fb3ba7733b"
+      },
+      {
+        "layout": "经典版",
+        "bytes": 1726962,
+        "sha256": "bdb891a636f6e8655fcb1a46e866b264f539835bed089056bc08e7282221b32d"
+      }
+    ],
+    "reviewed_rows": [],
+    "continuity_notes": [],
+    "direction_scores": [
+      28,
+      28,
+      28,
+      28
+    ]
+  },
+  {
+    "id": "moheng-pixel",
+    "slots": [
+      73,
+      74
+    ],
+    "versions": [
+      {
+        "layout": "当前版",
+        "bytes": 78920,
+        "sha256": "50a93e7db9f2d3e81d767f65e37bc6d8d16e45bdafe319bcce7c2240100146c9"
+      },
+      {
+        "layout": "经典版",
+        "bytes": 79146,
+        "sha256": "978998a406b9eb7a5bd09c4c273d38f9a809d396487ba5c57526ec0584e929f0"
+      }
+    ],
+    "reviewed_rows": [
+      {
+        "heading": "000",
+        "row": 51,
+        "reported": 76,
+        "enclosed": 0
+      },
+      {
+        "heading": "000",
+        "row": 52,
+        "reported": 62,
+        "enclosed": 0
+      },
+      {
+        "heading": "000",
+        "row": 53,
+        "reported": 62,
+        "enclosed": 0
+      },
+      {
+        "heading": "000",
+        "row": 54,
+        "reported": 34,
+        "enclosed": 0
+      },
+      {
+        "heading": "000",
+        "row": 55,
+        "reported": 34,
+        "enclosed": 0
+      },
+      {
+        "heading": "022.5",
+        "row": 53,
+        "reported": 50,
+        "enclosed": 0
+      },
+      {
+        "heading": "022.5",
+        "row": 54,
+        "reported": 38,
+        "enclosed": 0
+      },
+      {
+        "heading": "022.5",
+        "row": 55,
+        "reported": 38,
+        "enclosed": 0
+      },
+      {
+        "heading": "090",
+        "row": 55,
+        "reported": 40,
+        "enclosed": 0
+      },
+      {
+        "heading": "112.5",
+        "row": 55,
+        "reported": 42,
+        "enclosed": 0
+      },
+      {
+        "heading": "135",
+        "row": 59,
+        "reported": 34,
+        "enclosed": 0
+      },
+      {
+        "heading": "157.5",
+        "row": 65,
+        "reported": 38,
+        "enclosed": 0
+      },
+      {
+        "heading": "180",
+        "row": 65,
+        "reported": 34,
+        "enclosed": 0
+      },
+      {
+        "heading": "202.5",
+        "row": 65,
+        "reported": 36,
+        "enclosed": 0
+      },
+      {
+        "heading": "292.5",
+        "row": 51,
+        "reported": 40,
+        "enclosed": 0
+      },
+      {
+        "heading": "337.5",
+        "row": 53,
+        "reported": 44,
+        "enclosed": 0
+      }
+    ],
+    "continuity_notes": [
+      "000 has transparent interior hole rows (y=51, y=52, y=53, y=54, +1 more)",
+      "022.5 has transparent interior hole rows (y=53, y=54, y=55)",
+      "090 has transparent interior hole rows (y=55)",
+      "112.5 has transparent interior hole rows (y=55)",
+      "135 has transparent interior hole rows (y=59)",
+      "157.5 has transparent interior hole rows (y=65)",
+      "180 has transparent interior hole rows (y=65)",
+      "202.5 has transparent interior hole rows (y=65)",
+      "292.5 has transparent interior hole rows (y=51)",
+      "337.5 has transparent interior hole rows (y=53)"
+    ],
+    "direction_scores": [
+      28,
+      28,
+      28,
+      28
+    ]
+  },
+  {
+    "id": "moheng-toy",
+    "slots": [
+      73,
+      74
+    ],
+    "versions": [
+      {
+        "layout": "当前版",
+        "bytes": 1787036,
+        "sha256": "cc8df670bba4ddf7325b4c160d96592d25b00b4e9ac49f3570476efdfa1ed727"
+      },
+      {
+        "layout": "经典版",
+        "bytes": 1790416,
+        "sha256": "993df4b8cb60c0d23cf39ceb2ae223c2dc63aafbbaf14c57061de825068e62f7"
+      }
+    ],
+    "reviewed_rows": [
+      {
+        "heading": "000",
+        "row": 63,
+        "reported": 35,
+        "enclosed": 0
+      },
+      {
+        "heading": "180",
+        "row": 70,
+        "reported": 37,
+        "enclosed": 0
+      }
+    ],
+    "continuity_notes": [
+      "000 has transparent interior hole rows (y=63)",
+      "180 has transparent interior hole rows (y=70)"
+    ],
+    "direction_scores": [
+      28,
+      28,
+      28,
+      28
+    ]
+  },
+  {
+    "id": "taotaoyun-pixel",
+    "slots": [
+      73,
+      74
+    ],
+    "versions": [
+      {
+        "layout": "当前版",
+        "bytes": 44306,
+        "sha256": "84c1b5f50cbc379764e642ecece81e0e201cd18f28c66e713df54c82b0c04ff2"
+      },
+      {
+        "layout": "经典版",
+        "bytes": 44534,
+        "sha256": "195c93275f136549af77aaba16290f91f337f6b6344bc763263059178514fb39"
+      }
+    ],
+    "reviewed_rows": [],
+    "continuity_notes": [
+      "090->112.5 diff is a local outlier (476 pixels vs neighbor average 234)",
+      "247.5->270 diff is a local outlier (476 pixels vs neighbor average 234)"
+    ],
+    "direction_scores": [
+      28,
+      28,
+      28,
+      28
+    ]
+  },
+  {
+    "id": "taotaoyun-toy",
+    "slots": [
+      73,
+      74
+    ],
+    "versions": [
+      {
+        "layout": "当前版",
+        "bytes": 1428822,
+        "sha256": "047160b7790be6009a7190e585655de23c7ce1c22480785aa7d37cecc1295b01"
+      },
+      {
+        "layout": "经典版",
+        "bytes": 1423530,
+        "sha256": "38eb585f940a3c5abf872179887c9f95f2b69468cd923baefc0abe2afbf48a42"
+      }
+    ],
+    "reviewed_rows": [],
+    "continuity_notes": [],
+    "direction_scores": [
+      28,
+      28,
+      28,
+      28
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+#!/bin/zsh
+set -euo pipefail
+cd "${0:a:h}/.."
+dest=${DEST:-"$PWD/QA"}
+mkdir -p "$dest"
+for s in pixel toy; do
+    Build/三小只.app/Contents/MacOS/ThreeFriends --probe "$dest/$s-screen.json" --style $s --duration "${DURATION:-15}" >Build/probe-$s.log 2>&1 || {
+        error=$?
+        cat Build/probe-$s.log >&2
+        exit "$error"
+    }
+    test -s "$dest/$s-screen.json"
+    grep -E 'edition|screen_hz|gpu_ms_p95|presented_fps|long_gaps|skips|errors' "$dest/$s-screen.json"
+done

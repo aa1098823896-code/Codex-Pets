@@ -1,0 +1,105 @@
+{
+  "default_sound" : "off",
+  "display_rates" : [
+    60,
+    90,
+    120,
+    144,
+    165,
+    240
+  ],
+  "edge_drop_clear" : true,
+  "frames" : 484,
+  "hidden_desktop_stays_hidden" : true,
+  "hidden_panels_paused" : true,
+  "layout_after_demo" : true,
+  "layout_after_group" : true,
+  "modes" : [
+    {
+      "mode" : "摸摸",
+      "ok" : true,
+      "style" : "pixel"
+    },
+    {
+      "mode" : "喂零食",
+      "ok" : true,
+      "style" : "pixel"
+    },
+    {
+      "mode" : "接星星",
+      "ok" : true,
+      "style" : "pixel"
+    },
+    {
+      "mode" : "招牌秀",
+      "ok" : true,
+      "style" : "pixel"
+    },
+    {
+      "mode" : "巡游",
+      "ok" : true,
+      "style" : "pixel"
+    },
+    {
+      "mode" : "星星接力",
+      "ok" : true,
+      "style" : "pixel"
+    },
+    {
+      "mode" : "三重奏",
+      "ok" : true,
+      "style" : "pixel"
+    },
+    {
+      "mode" : "摸摸",
+      "ok" : true,
+      "style" : "toy"
+    },
+    {
+      "mode" : "喂零食",
+      "ok" : true,
+      "style" : "toy"
+    },
+    {
+      "mode" : "接星星",
+      "ok" : true,
+      "style" : "toy"
+    },
+    {
+      "mode" : "招牌秀",
+      "ok" : true,
+      "style" : "toy"
+    },
+    {
+      "mode" : "巡游",
+      "ok" : true,
+      "style" : "toy"
+    },
+    {
+      "mode" : "星星接力",
+      "ok" : true,
+      "style" : "toy"
+    },
+    {
+      "mode" : "三重奏",
+      "ok" : true,
+      "style" : "toy"
+    }
+  ],
+  "movement_cancelled_during_demo" : true,
+  "opposing_run_checks" : 6744,
+  "relay_max_step_reference_px_at_120hz" : 16.711391448974609,
+  "simulated_input" : true,
+  "stars_caught" : 1296,
+  "successful" : true,
+  "switch_mid_relay" : true,
+  "tested_scales" : [
+    0.5,
+    0.81999999999999995,
+    1,
+    1.6499999999999999
+  ],
+  "touch_checks" : 969174,
+  "window_only_group_samples" : 32,
+  "window_only_solo_actions" : 210
+}

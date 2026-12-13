@@ -1,0 +1,5 @@
+#!/bin/zsh
+set -euo pipefail
+cd "${0:a:h}/.."
+Tools/compile Tests/Verify.swift -o Build/verify
+Build/verify "${DEST:-QA}"

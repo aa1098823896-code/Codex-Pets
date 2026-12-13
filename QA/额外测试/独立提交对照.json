@@ -1,0 +1,55 @@
+{
+  "device" : "Apple M5",
+  "method" : "mach_wait_until at 120 samples\/s; each tick renders 3 independent panels, waits for GPU completion. No display\/compositor.",
+  "physical_display" : false,
+  "pixel" : {
+    "batch_wall_ms" : {
+      "max" : 7.3698333333333332,
+      "median" : 1.712,
+      "p95" : 3.2833749999999999,
+      "p99" : 3.9506250000000001
+    },
+    "batches_over_8_33_ms" : 1,
+    "elapsed_s" : 11.994346041666667,
+    "independent_panels" : 3,
+    "scheduled_to_finished_ms" : {
+      "max" : 8.7289166666666667,
+      "median" : 2.9409166666666668,
+      "p95" : 4.5163333333333338,
+      "p99" : 5.300958333333333
+    },
+    "timed_batches" : 1440,
+    "total_gpu_ms" : {
+      "max" : 11.247458336583804,
+      "median" : 1.6128333372762427,
+      "p95" : 4.6362916691577993,
+      "p99" : 6.3830833314568736
+    }
+  },
+  "shared_submission" : false,
+  "target_hz" : 120,
+  "toy" : {
+    "batch_wall_ms" : {
+      "max" : 21.514458333333334,
+      "median" : 2.3112083333333335,
+      "p95" : 5.1462500000000002,
+      "p99" : 8.3060416666666672
+    },
+    "batches_over_8_33_ms" : 20,
+    "elapsed_s" : 11.995103708333334,
+    "independent_panels" : 3,
+    "scheduled_to_finished_ms" : {
+      "max" : 21.598041666666667,
+      "median" : 3.4045416666666668,
+      "p95" : 6.5157916666666669,
+      "p99" : 9.6738750000000007
+    },
+    "timed_batches" : 1440,
+    "total_gpu_ms" : {
+      "max" : 17.099124990636483,
+      "median" : 2.6058750008814968,
+      "p95" : 4.7270833456423134,
+      "p99" : 6.4632499925210141
+    }
+  }
+}

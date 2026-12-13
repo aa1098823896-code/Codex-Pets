@@ -1,0 +1,7 @@
+#!/bin/zsh
+set -eu
+cd "${0:a:h}/.."
+mkdir -p Assets
+FAST=1 Tools/compile -D MAKE_ICON Tools/Icon.swift -o Build/icon
+Build/icon
+iconutil -c icns Build/Friends.iconset -o Assets/Friends.icns

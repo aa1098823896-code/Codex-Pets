@@ -1,0 +1,34 @@
+# Local macOS metadata and compiler output
+.DS_Store
+._*
+/Build/
+/.build/
+/DerivedData/
+/.swiftpm/
+*.dSYM/
+*.app/
+*.xcuserstate
+xcuserdata/
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+*.backup
+
+# Videos and per-character test loops are distributed with releases.
+/QA/*.mp4
+/QA/图集/*/循环/
+*.zip
+/*.sha256
+/SHA256SUMS
+/SHA256SUMS.txt
+
+# Local signing and configuration
+.env
+.env.*
+*.p12
+*.p8
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile

@@ -1,0 +1,9 @@
+#!/bin/zsh
+set -eu
+cd "${0:a:h}/.."
+mkdir -p Build QA
+MODE=(-O -whole-module-optimization)
+if [[ "${FAST:-0}" == "1" ]]; then MODE=(-Onone -j 2); fi
+src=(Sources/*.swift)
+swiftc -target arm64-apple-macosx14.0 -swift-version 5 $MODE ${src:#Sources/App.swift} Tests/Interaction.swift -o Build/test-interaction
+Build/test-interaction

@@ -1,0 +1,6 @@
+#!/bin/zsh
+set -eu
+cd "${0:a:h}/.."
+mkdir -p Build QA
+Tools/compile Sources/Chimes.swift Tools/Movie.swift -o Build/movie
+Build/movie "$@"

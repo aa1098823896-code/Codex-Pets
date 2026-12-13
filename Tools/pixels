@@ -1,0 +1,9 @@
+#!/bin/zsh
+set -eu
+cd "${0:a:h}/.."
+mkdir -p Build
+if [[ "$1" == "ink" ]]; then
+   swiftc -O -whole-module-optimization -swift-version 5 -D INK Sources/{Geometry,Motion,Moheng*,PixelGrid,PixelInk*}.swift Tools/PixelStudy.swift -o Build/pixels-ink
+else
+   swiftc -O -whole-module-optimization -swift-version 5 Sources/{Geometry,Motion,PlushRig,PixelGrid,PixelCloud*}.swift Tools/PixelStudy.swift -o Build/pixels-cloud
+fi

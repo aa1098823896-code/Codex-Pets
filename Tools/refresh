@@ -1,0 +1,6 @@
+#!/bin/zsh
+set -eu
+cd "${0:a:h}/.."
+PYTHON=${PYTHON:-python3}
+Tools/build-export
+"$PYTHON" Tools/pack.py

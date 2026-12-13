@@ -1,0 +1,18 @@
+#!/bin/zsh
+set -eu
+cd "${0:a:h}/.."
+mkdir -p Build/tone QA
+python3 - <<'PY'
+from pathlib import Path
+s=Path('Sources/Chimes.swift').read_text()
+assert s.count("output = try? ChimeOutput()")==1 and s.count("init(engine: AVAudioEngine = AVAudioEngine())")==1
+s=s.replace("output = try? ChimeOutput()", "output = try? offlineGraph()")
+s=s.replace("init(engine: AVAudioEngine = AVAudioEngine())", "init(engine: AVAudioEngine)")
+s=s.replace("        engine.prepare()", "        precondition(engine.isInManualRenderingMode && engine.manualRenderingMode == .offline)\n        engine.prepare()")
+s=s.replace("        player.scheduleBuffer(pcm)", "        precondition(engine.isInManualRenderingMode && engine.manualRenderingMode == .offline)\n        player.scheduleBuffer(pcm)")
+Path("Build/tone/Offline.swift").write_text(s+"\n"+Path('Tests/Audio.swift').read_text())
+PY
+swiftc -swift-version 5 -target arm64-apple-macos14.0 -O -whole-module-optimization -warnings-as-errors Sources/Geometry.swift Build/tone/Offline.swift -o Build/tone/audit
+Build/tone/audit
+
+cp Build/tone/metrics.json QA/audio.json

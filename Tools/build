@@ -1,0 +1,14 @@
+#!/bin/zsh
+set -euo pipefail
+cd "${0:a:h}/.."
+app=Build/三小只.app
+mkdir -p "$app/Contents/"{MacOS,Resources}
+MODE=(-O -whole-module-optimization)
+if [[ "${FAST:-0}" == "1" ]]; then MODE=(-Onone -j 4); fi
+swiftc -target arm64-apple-macosx14.0 -swift-version 5 $MODE Sources/*.swift -o "$app/Contents/MacOS/ThreeFriends"
+cp Tools/Info.plist "$app/Contents/"
+cp Sources/Render.metal "$app/Contents/Resources/"
+if [[ -f Assets/Friends.icns ]]; then cp Assets/Friends.icns "$app/Contents/Resources/"; fi
+codesign --force --sign - --timestamp=none "$app"
+codesign --verify --strict "$app"
+plutil -lint "$app/Contents/Info.plist"

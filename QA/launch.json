@@ -1,0 +1,10 @@
+{
+  "clean_restart": true,
+  "concurrent_starts": 18,
+  "crash_recovery": true,
+  "physical_paths": 2,
+  "primary_owners": 1,
+  "quiet_launch": true,
+  "successful_reopens": 6,
+  "symlink_rejected": true
+}

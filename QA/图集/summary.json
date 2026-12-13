@@ -1,0 +1,164 @@
+[
+  {
+    "key": "taotaoyun-pixel",
+    "name": "桃桃云 · 像素",
+    "editions": [
+      {
+        "layout": "当前版",
+        "validated": true,
+        "bytes": 44306,
+        "sha256": "84c1b5f50cbc379764e642ecece81e0e201cd18f28c66e713df54c82b0c04ff2"
+      },
+      {
+        "layout": "经典版",
+        "validated": true,
+        "bytes": 44534,
+        "sha256": "195c93275f136549af77aaba16290f91f337f6b6344bc763263059178514fb39"
+      }
+    ],
+    "jump": [
+      198,
+      186,
+      178,
+      186,
+      198
+    ],
+    "margin": 4,
+    "continuity_warnings": 2
+  },
+  {
+    "key": "lanrongjie-pixel",
+    "name": "蓝绒结 · 像素",
+    "editions": [
+      {
+        "layout": "当前版",
+        "validated": true,
+        "bytes": 42884,
+        "sha256": "13c82ada6b1efa56eaa441dab6c2aba9e5b6ad549c4fbf4643b8a7d21d9ee9b9"
+      },
+      {
+        "layout": "经典版",
+        "validated": true,
+        "bytes": 42948,
+        "sha256": "9938f3027ff9d54618fb39b6ff9c08134af8a4234a3fa95699664331dccc06de"
+      }
+    ],
+    "jump": [
+      198,
+      186,
+      178,
+      186,
+      198
+    ],
+    "margin": 10,
+    "continuity_warnings": 4
+  },
+  {
+    "key": "moheng-pixel",
+    "name": "墨衡 · 像素",
+    "editions": [
+      {
+        "layout": "当前版",
+        "validated": true,
+        "bytes": 78920,
+        "sha256": "50a93e7db9f2d3e81d767f65e37bc6d8d16e45bdafe319bcce7c2240100146c9"
+      },
+      {
+        "layout": "经典版",
+        "validated": true,
+        "bytes": 79146,
+        "sha256": "978998a406b9eb7a5bd09c4c273d38f9a809d396487ba5c57526ec0584e929f0"
+      }
+    ],
+    "jump": [
+      196,
+      176,
+      166,
+      176,
+      196
+    ],
+    "margin": 8,
+    "continuity_warnings": 10
+  },
+  {
+    "key": "taotaoyun-toy",
+    "name": "桃桃云 · 立体",
+    "editions": [
+      {
+        "layout": "当前版",
+        "validated": true,
+        "bytes": 1428822,
+        "sha256": "047160b7790be6009a7190e585655de23c7ce1c22480785aa7d37cecc1295b01"
+      },
+      {
+        "layout": "经典版",
+        "validated": true,
+        "bytes": 1423530,
+        "sha256": "38eb585f940a3c5abf872179887c9f95f2b69468cd923baefc0abe2afbf48a42"
+      }
+    ],
+    "jump": [
+      196,
+      187,
+      179,
+      187,
+      196
+    ],
+    "margin": 9,
+    "continuity_warnings": 0
+  },
+  {
+    "key": "lanrongjie-toy",
+    "name": "蓝绒结 · 立体",
+    "editions": [
+      {
+        "layout": "当前版",
+        "validated": true,
+        "bytes": 1724620,
+        "sha256": "8a51d1aada5f6c7fc7a6ad207c2869ae68159ebb008d74e14ecd06fb3ba7733b"
+      },
+      {
+        "layout": "经典版",
+        "validated": true,
+        "bytes": 1726962,
+        "sha256": "bdb891a636f6e8655fcb1a46e866b264f539835bed089056bc08e7282221b32d"
+      }
+    ],
+    "jump": [
+      196,
+      188,
+      180,
+      188,
+      196
+    ],
+    "margin": 9,
+    "continuity_warnings": 0
+  },
+  {
+    "key": "moheng-toy",
+    "name": "墨衡 · 立体",
+    "editions": [
+      {
+        "layout": "当前版",
+        "validated": true,
+        "bytes": 1787036,
+        "sha256": "cc8df670bba4ddf7325b4c160d96592d25b00b4e9ac49f3570476efdfa1ed727"
+      },
+      {
+        "layout": "经典版",
+        "validated": true,
+        "bytes": 1790416,
+        "sha256": "993df4b8cb60c0d23cf39ceb2ae223c2dc63aafbbaf14c57061de825068e62f7"
+      }
+    ],
+    "jump": [
+      196,
+      179,
+      170,
+      179,
+      196
+    ],
+    "margin": 12,
+    "continuity_warnings": 2
+  }
+]

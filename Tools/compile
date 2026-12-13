@@ -1,0 +1,8 @@
+#!/bin/zsh
+set -eu
+cd "${0:a:h}/.."
+mkdir -p Build
+MODE=(-O -whole-module-optimization)
+if [[ "${FAST:-0}" == "1" ]]; then MODE=(-Onone -j 3); fi
+COMMON=(Sources/{Geometry,Engine,Edition,Motion,Play,Garden,Animator,StageShow,Moheng*,Plush*,Pixel*,Effects*}.swift(N))
+swiftc -swift-version 5 $MODE $COMMON "$@"
